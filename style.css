@@ -432,3 +432,368 @@ main {
     margin-bottom: 48px;
   }
 }
+
+.campaign-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.campaign-full {
+  padding: 0;
+  overflow: hidden;
+}
+
+.ibe-banner {
+  position: relative;
+  width: 100%;
+  padding: 24px;
+  background:
+    radial-gradient(circle at 72% 25%, rgba(56, 189, 248, 0.16), transparent 48%),
+    radial-gradient(circle at 18% 85%, rgba(129, 140, 248, 0.14), transparent 52%),
+    linear-gradient(180deg, #060b14 0%, #040810 100%);
+  border-radius: 14px;
+}
+
+.ibe-brand-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.ibe-logo-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: #050811;
+  background: linear-gradient(135deg, #38bdf8, #818cf8);
+}
+
+.ibe-divider {
+  color: rgba(148, 163, 184, 0.35);
+  font-size: 1.2rem;
+}
+
+.ibe-brand-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: #e2e8f0;
+}
+
+.ibe-stage {
+  display: grid;
+  grid-template-columns: 1.05fr 1.05fr auto 1.1fr;
+  gap: 18px;
+  align-items: center;
+}
+
+.ibe-title {
+  font-size: clamp(1.7rem, 2.8vw, 2.4rem);
+  line-height: 1.06;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.ibe-title span {
+  color: #38bdf8;
+}
+
+.ibe-sub-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  margin-bottom: 10px;
+}
+
+.ibe-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #38bdf8;
+  display: inline-block;
+}
+
+.ibe-desc {
+  font-size: 0.86rem;
+  color: #94a3b8;
+  margin-bottom: 16px;
+  max-width: 360px;
+}
+
+.ibe-desc strong {
+  color: #38bdf8;
+}
+
+.ibe-features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.ibe-feat {
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 8px;
+  padding: 8px 6px;
+  text-align: center;
+}
+
+.ibe-feat-ico {
+  color: #38bdf8;
+  font-size: 0.95rem;
+  margin-bottom: 3px;
+}
+
+.ibe-feat span {
+  display: block;
+  font-size: 0.65rem;
+  line-height: 1.2;
+  color: #cbd5e1;
+}
+
+.ibe-cta {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #38bdf8, #818cf8);
+  color: #050811;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-decoration: none;
+  box-shadow: 0 0 22px rgba(56, 189, 248, 0.35);
+}
+
+.ibe-footer-tag {
+  margin-top: 12px;
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  color: #94a3b8;
+}
+
+.ibe-doc-sheet {
+  background: #f8fafc;
+  color: #0f172a;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 0.66rem;
+  box-shadow: 0 0 28px rgba(56, 189, 248, 0.25);
+  border: 1.5px solid #38bdf8;
+}
+
+.ibe-doc-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+}
+
+.ibe-doc-title {
+  font-weight: 800;
+  font-size: 0.82rem;
+}
+
+.ibe-doc-brand {
+  font-weight: 700;
+  color: #2563eb;
+  font-size: 0.64rem;
+}
+
+.ibe-doc-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+  line-height: 1.25;
+}
+
+.ibe-right-meta {
+  text-align: right;
+}
+
+.ibe-mini-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 8px;
+  font-size: 0.62rem;
+}
+
+.ibe-mini-table th,
+.ibe-mini-table td {
+  padding: 4px 4px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.ibe-mini-table th {
+  background: #f1f5f9;
+  font-weight: 700;
+}
+
+.ibe-doc-totals {
+  margin-left: auto;
+  width: 62%;
+  font-size: 0.64rem;
+}
+
+.ibe-doc-totals > div {
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 4px;
+}
+
+.ibe-doc-total-bar {
+  background: #38bdf8;
+  color: #06101d;
+  border-radius: 4px;
+  font-weight: 800;
+  margin-top: 3px;
+}
+
+.ibe-dock {
+  height: 8px;
+  margin: 6px auto 0;
+  width: 78%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, transparent, #38bdf8, transparent);
+}
+
+.ibe-arrow {
+  font-size: 1.35rem;
+  color: #38bdf8;
+  font-weight: 700;
+  text-align: center;
+}
+
+.ibe-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ibe-extracted-card {
+  background: rgba(10, 18, 34, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 0.66rem;
+}
+
+.ibe-ext-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.ibe-check {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #22d3ee;
+  color: #04101a;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 0.78rem;
+}
+
+.ibe-ext-title {
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: #ffffff;
+}
+
+.ibe-ext-sub {
+  color: #94a3b8;
+  font-size: 0.62rem;
+}
+
+.ibe-ext-box {
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 7px;
+  padding: 8px;
+}
+
+.ibe-ext-label {
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 6px;
+}
+
+.ibe-ext-row {
+  display: grid;
+  grid-template-columns: 1.5fr 0.45fr 0.8fr 0.8fr;
+  gap: 4px;
+  padding: 4px 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  color: #cbd5e1;
+  font-size: 0.6rem;
+}
+
+.ibe-ext-sum {
+  margin-left: auto;
+  width: 62%;
+  padding-top: 6px;
+  font-size: 0.62rem;
+  color: #cbd5e1;
+}
+
+.ibe-ext-sum > div {
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 0;
+}
+
+.ibe-ext-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+  padding: 6px 8px;
+  border-radius: 5px;
+  background: rgba(56, 189, 248, 0.16);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  color: #38bdf8;
+  font-weight: 800;
+  font-size: 0.74rem;
+}
+
+.ibe-tag-pill {
+  align-self: flex-end;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+@media (max-width: 980px) {
+  .ibe-stage {
+    grid-template-columns: 1fr;
+  }
+  .ibe-arrow {
+    transform: rotate(90deg);
+  }
+  .ibe-features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
