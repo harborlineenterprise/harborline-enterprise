@@ -78,7 +78,8 @@ body {
 
 .nav {
   display: flex;
-  gap: 24px;
+  gap: 22px;
+  flex-wrap: wrap;
 }
 
 .nav a {
@@ -204,6 +205,12 @@ main {
   gap: 18px;
 }
 
+.campaign-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+
 .magic-card,
 .magic-panel {
   position: relative;
@@ -222,6 +229,63 @@ main {
 .magic-card:hover {
   border-color: var(--border-hover);
   transform: translateY(-2px);
+}
+
+.campaign-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.campaign-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.badge-active {
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+}
+
+.badge-upcoming {
+  color: #a5b4fc;
+  background: rgba(129, 140, 248, 0.12);
+  border: 1px solid rgba(129, 140, 248, 0.28);
+}
+
+.campaign-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.campaign-meta a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.campaign-meta a:hover {
+  text-decoration: underline;
 }
 
 .card-glow {
@@ -247,7 +311,14 @@ main {
   font-size: 0.78rem;
   font-weight: 700;
   color: var(--accent);
+}
+
+.magic-card .index {
   margin-bottom: 12px;
+}
+
+.campaign-card .index {
+  margin-bottom: 0;
 }
 
 .magic-card h3 {
@@ -344,7 +415,7 @@ main {
     padding: 16px 6%;
   }
   .nav {
-    gap: 16px;
+    gap: 14px;
   }
   main {
     padding: 44px 6% 64px;
