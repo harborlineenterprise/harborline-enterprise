@@ -86,3 +86,44 @@ if (campTrack && campPrev && campNext && campDots.length) {
     campViewport.addEventListener("pointerup", () => setTimeout(syncCounter, 0), { passive: true });
   }
 }
+
+(() => {
+  const track = document.getElementById("campTrack");
+  const viewport = document.getElementById("campViewport");
+  const prevBtn = document.getElementById("campPrev");
+  const nextBtn = document.getElementById("campNext");
+  const inds = Array.from(document.querySelectorAll(".ref-ind"));
+
+  if (!track || !prevBtn || !nextBtn || !inds.length) return;
+
+  let index = 0;
+  const total = inds.length;
+
+  function renderSlide(nextIndex) {
+    index = ((nextIndex % total) + total) % total;
+    track.style.transform = `translateX(-${index * 100}%)`;
+    inds.forEach((item, i) => {
+      item.classList.toggle("is-active", i === index);
+      item.setAttribute("aria-selected", i === index ? "true" : "false");
+    });
+  }
+
+  prevBtn.addEventListener("click", () => renderSlide(index - 1));
+  nextBtn.addEventListener("click", () => renderSlide(index + 1));
+  inds.forEach((item, i) => {
+    item.addEventListener("click", () => renderSlide(i));
+  });
+
+  if (viewport) {
+    let startX = 0;
+    viewport.addEventListener("pointerdown", (e) => {
+      startX = e.clientX;
+    }, { passive: true });
+    viewport.addEventListener("pointerup", (e) => {
+      const diff = e.clientX - startX;
+      if (Math.abs(diff) > 40) {
+        renderSlide(diff < 0 ? index + 1 : index - 1);
+      }
+    }, { passive: true });
+  }
+})();
