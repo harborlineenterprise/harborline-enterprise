@@ -797,3 +797,127 @@ main {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+.carousel-shell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.carousel-viewport {
+  overflow: hidden;
+  width: 100%;
+  border-radius: 14px;
+  touch-action: pan-y;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.carousel-slide {
+  min-width: 100%;
+}
+
+.carousel-arrow {
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  background: rgba(10, 18, 34, 0.92);
+  color: #f8fafc;
+  font-size: 1.5rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+  z-index: 3;
+}
+
+.carousel-arrow:hover {
+  border-color: #38bdf8;
+  background: rgba(56, 189, 248, 0.16);
+  transform: scale(1.05);
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.camp-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(148, 163, 184, 0.35);
+  cursor: pointer;
+  transition: width 0.25s ease, background 0.25s ease;
+}
+
+.camp-dot.is-active {
+  width: 22px;
+  background: #38bdf8;
+}
+
+.alt-slide-banner {
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.alt-slide-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.alt-slide-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.alt-stat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.82);
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  font-size: 0.85rem;
+}
+
+.alt-stat span {
+  color: #38bdf8;
+  font-weight: 800;
+  font-size: 0.72rem;
+  min-width: 36px;
+}
+
+.alt-stat b {
+  color: #f8fafc;
+  font-weight: 600;
+}
+
+@media (max-width: 780px) {
+  .carousel-arrow {
+    width: 34px;
+    height: 34px;
+    font-size: 1.25rem;
+  }
+  .alt-slide-grid {
+    grid-template-columns: 1fr;
+  }
+}

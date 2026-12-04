@@ -31,3 +31,42 @@ if ("IntersectionObserver" in window) {
 } else {
   revealEls.forEach((el) => el.classList.add("is-visible"));
 }
+
+const campTrack = document.getElementById("campTrack");
+const campViewport = document.getElementById("campViewport");
+const campPrev = document.getElementById("campPrev");
+const campNext = document.getElementById("campNext");
+const campDots = Array.from(document.querySelectorAll(".camp-dot"));
+
+if (campTrack && campPrev && campNext && campDots.length) {
+  let activeSlide = 0;
+  const totalSlides = campDots.length;
+
+  const goToSlide = (idx) => {
+    activeSlide = ((idx % totalSlides) + totalSlides) % totalSlides;
+    campTrack.style.transform = `translateX(-${activeSlide * 100}%)`;
+    campDots.forEach((dot, i) => {
+      dot.classList.toggle("is-active", i === activeSlide);
+    });
+  };
+
+  campPrev.addEventListener("click", () => goToSlide(activeSlide - 1));
+  campNext.addEventListener("click", () => goToSlide(activeSlide + 1));
+  campDots.forEach((dot, i) => {
+    dot.addEventListener("click", () => goToSlide(i));
+  });
+
+  if (campViewport) {
+    let startX = 0;
+    campViewport.addEventListener("pointerdown", (e) => {
+      startX = e.clientX;
+    }, { passive: true });
+
+    campViewport.addEventListener("pointerup", (e) => {
+      const dx = e.clientX - startX;
+      if (Math.abs(dx) > 45) {
+        goToSlide(dx < 0 ? activeSlide + 1 : activeSlide - 1);
+      }
+    }, { passive: true });
+  }
+}

@@ -63,159 +63,228 @@
         <h2>Campaigns</h2>
         <p>Product rollouts and campaigns built under Harborline Enterprise.</p>
       </div>
-      <div class="campaign-grid">
-        <article class="magic-card campaign-card campaign-full">
-          <div class="card-glow"></div>
-          <div class="ibe-banner">
-            <div class="ibe-brand-row">
-              <div class="ibe-logo-mark">H</div>
-              <span class="ibe-divider">|</span>
-              <span class="ibe-brand-name">Harborline<br />Enterprise</span>
+
+      <div class="carousel-shell">
+        <button type="button" class="carousel-arrow prev" id="campPrev" aria-label="Previous campaign">&#8249;</button>
+
+        <div class="carousel-viewport" id="campViewport">
+          <div class="carousel-track" id="campTrack">
+            <div class="carousel-slide">
+              <article class="magic-card campaign-card campaign-full">
+                <div class="card-glow"></div>
+                <div class="ibe-banner">
+                  <div class="ibe-brand-row">
+                    <div class="ibe-logo-mark">H</div>
+                    <span class="ibe-divider">|</span>
+                    <span class="ibe-brand-name">Harborline<br />Enterprise</span>
+                  </div>
+
+                  <div class="ibe-stage">
+                    <div class="ibe-left">
+                      <h3 class="ibe-title">Invoice Bill<br /><span>Extractor</span></h3>
+                      <div class="ibe-sub-row">
+                        <span>Scan</span>
+                        <i class="ibe-dot"></i>
+                        <span>Extract</span>
+                        <i class="ibe-dot"></i>
+                        <span>Organize</span>
+                      </div>
+                      <p class="ibe-desc">Turn your invoices and bills into structured, editable data — <strong>instantly.</strong></p>
+
+                      <div class="ibe-features">
+                        <div class="ibe-feat">
+                          <div class="ibe-feat-ico">⌖</div>
+                          <span>Smart Scanning</span>
+                        </div>
+                        <div class="ibe-feat">
+                          <div class="ibe-feat-ico">◈</div>
+                          <span>AI-Powered Extraction</span>
+                        </div>
+                        <div class="ibe-feat">
+                          <div class="ibe-feat-ico">⚡</div>
+                          <span>Instant Results</span>
+                        </div>
+                        <div class="ibe-feat">
+                          <div class="ibe-feat-ico">✔</div>
+                          <span>100% Secure &amp; Reliable</span>
+                        </div>
+                      </div>
+
+                      <a href="#channels" class="ibe-cta">Boost Your Productivity →</a>
+                      <div class="ibe-footer-tag">WITH HARBORLINE ENTERPRISE</div>
+                    </div>
+
+                    <div class="ibe-center-doc">
+                      <div class="ibe-doc-sheet">
+                        <div class="ibe-doc-head">
+                          <span class="ibe-doc-title">INVOICE</span>
+                          <span class="ibe-doc-brand">Harborline Enterprise</span>
+                        </div>
+                        <div class="ibe-doc-meta">
+                          <div>
+                            <strong>Bill To:</strong><br />
+                            Acme Corporation<br />
+                            123 Business Ave,<br />
+                            New York, NY 10001
+                          </div>
+                          <div class="ibe-right-meta">
+                            <span>Invoice No:</span> <b>INV-2026-1047</b><br />
+                            <span>Date:</span> <b>Sep 29, 2026</b><br />
+                            <span>Due Date:</span> <b>Oct 29, 2026</b>
+                          </div>
+                        </div>
+                        <table class="ibe-mini-table">
+                          <thead>
+                            <tr>
+                              <th>Description</th>
+                              <th>Qty</th>
+                              <th>Rate</th>
+                              <th>Amount</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Web Development Services</td>
+                              <td>1</td>
+                              <td>$2,500.00</td>
+                              <td>$2,500.00</td>
+                            </tr>
+                            <tr>
+                              <td>UI/UX Design</td>
+                              <td>1</td>
+                              <td>$1,200.00</td>
+                              <td>$1,200.00</td>
+                            </tr>
+                            <tr>
+                              <td>Consulting</td>
+                              <td>5</td>
+                              <td>$150.00</td>
+                              <td>$750.00</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div class="ibe-doc-totals">
+                          <div><span>Subtotal</span><b>$4,450.00</b></div>
+                          <div><span>Tax (10%)</span><b>$445.00</b></div>
+                          <div class="ibe-doc-total-bar"><span>Total</span><b>$4,895.00</b></div>
+                        </div>
+                      </div>
+                      <div class="ibe-dock"></div>
+                    </div>
+
+                    <div class="ibe-arrow">➔</div>
+
+                    <div class="ibe-right-col">
+                      <div class="ibe-extracted-card">
+                        <div class="ibe-ext-top">
+                          <span class="ibe-check">✓</span>
+                          <div>
+                            <div class="ibe-ext-title">Extraction Complete!</div>
+                            <div class="ibe-ext-sub">Invoice data has been successfully extracted.</div>
+                          </div>
+                        </div>
+                        <div class="ibe-ext-box">
+                          <div class="ibe-ext-label">Line Items</div>
+                          <div class="ibe-ext-row">
+                            <span>Web Development Services</span>
+                            <span>1</span>
+                            <span>$2,500.00</span>
+                            <span>$2,500.00</span>
+                          </div>
+                          <div class="ibe-ext-row">
+                            <span>UI/UX Design</span>
+                            <span>1</span>
+                            <span>$1,200.00</span>
+                            <span>$1,200.00</span>
+                          </div>
+                          <div class="ibe-ext-row">
+                            <span>Consulting</span>
+                            <span>5</span>
+                            <span>$150.00</span>
+                            <span>$750.00</span>
+                          </div>
+                          <div class="ibe-ext-sum">
+                            <div><span>Subtotal</span><b>$4,450.00</b></div>
+                            <div><span>Tax (10%)</span><b>$445.00</b></div>
+                          </div>
+                          <div class="ibe-ext-total">
+                            <span>Total</span>
+                            <b>$4,895.00</b>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="ibe-tag-pill">
+                        <span>📈</span>
+                        <span>Accurate. Fast. Reliable.</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
             </div>
 
-            <div class="ibe-stage">
-              <div class="ibe-left">
-                <h3 class="ibe-title">Invoice Bill<br /><span>Extractor</span></h3>
-                <div class="ibe-sub-row">
-                  <span>Scan</span>
-                  <i class="ibe-dot"></i>
-                  <span>Extract</span>
-                  <i class="ibe-dot"></i>
-                  <span>Organize</span>
-                </div>
-                <p class="ibe-desc">Turn your invoices and bills into structured, editable data — <strong>instantly.</strong></p>
-
-                <div class="ibe-features">
-                  <div class="ibe-feat">
-                    <div class="ibe-feat-ico">⌖</div>
-                    <span>Smart Scanning</span>
+            <div class="carousel-slide">
+              <article class="magic-card campaign-card campaign-full">
+                <div class="card-glow"></div>
+                <div class="ibe-banner alt-slide-banner">
+                  <div class="ibe-brand-row">
+                    <div class="ibe-logo-mark">H</div>
+                    <span class="ibe-divider">|</span>
+                    <span class="ibe-brand-name">Harborline<br />Enterprise</span>
                   </div>
-                  <div class="ibe-feat">
-                    <div class="ibe-feat-ico">◈</div>
-                    <span>AI-Powered Extraction</span>
-                  </div>
-                  <div class="ibe-feat">
-                    <div class="ibe-feat-ico">⚡</div>
-                    <span>Instant Results</span>
-                  </div>
-                  <div class="ibe-feat">
-                    <div class="ibe-feat-ico">✔</div>
-                    <span>100% Secure &amp; Reliable</span>
-                  </div>
-                </div>
-
-                <a href="#channels" class="ibe-cta">Boost Your Productivity →</a>
-                <div class="ibe-footer-tag">WITH HARBORLINE ENTERPRISE</div>
-              </div>
-
-              <div class="ibe-center-doc">
-                <div class="ibe-doc-sheet">
-                  <div class="ibe-doc-head">
-                    <span class="ibe-doc-title">INVOICE</span>
-                    <span class="ibe-doc-brand">Harborline Enterprise</span>
-                  </div>
-                  <div class="ibe-doc-meta">
+                  <div class="alt-slide-grid">
                     <div>
-                      <strong>Bill To:</strong><br />
-                      Acme Corporation<br />
-                      123 Business Ave,<br />
-                      New York, NY 10001
+                      <span class="pill">CAMPAIGN 02</span>
+                      <h3 class="ibe-title">Workflow <span>Systems</span></h3>
+                      <p class="ibe-desc">Structured automation and clean web interfaces built for fast everyday execution.</p>
+                      <a href="#systems" class="ibe-cta">Explore Systems →</a>
                     </div>
-                    <div class="ibe-right-meta">
-                      <span>Invoice No:</span> <b>INV-2026-1047</b><br />
-                      <span>Date:</span> <b>Sep 29, 2026</b><br />
-                      <span>Due Date:</span> <b>Oct 29, 2026</b>
+                    <div class="alt-slide-panel">
+                      <div class="alt-stat"><span>01</span><b>Automated Pipelines</b></div>
+                      <div class="alt-stat"><span>02</span><b>Clean Web Interfaces</b></div>
+                      <div class="alt-stat"><span>03</span><b>Scalable Digital Tools</b></div>
                     </div>
-                  </div>
-                  <table class="ibe-mini-table">
-                    <thead>
-                      <tr>
-                        <th>Description</th>
-                        <th>Qty</th>
-                        <th>Rate</th>
-                        <th>Amount</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr>
-                        <td>Web Development Services</td>
-                        <td>1</td>
-                        <td>$2,500.00</td>
-                        <td>$2,500.00</td>
-                      </tr>
-                      <tr>
-                        <td>UI/UX Design</td>
-                        <td>1</td>
-                        <td>$1,200.00</td>
-                        <td>$1,200.00</td>
-                      </tr>
-                      <tr>
-                        <td>Consulting</td>
-                        <td>5</td>
-                        <td>$150.00</td>
-                        <td>$750.00</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                  <div class="ibe-doc-totals">
-                    <div><span>Subtotal</span><b>$4,450.00</b></div>
-                    <div><span>Tax (10%)</span><b>$445.00</b></div>
-                    <div class="ibe-doc-total-bar"><span>Total</span><b>$4,895.00</b></div>
                   </div>
                 </div>
-                <div class="ibe-dock"></div>
-              </div>
+              </article>
+            </div>
 
-              <div class="ibe-arrow">➔</div>
-
-              <div class="ibe-right-col">
-                <div class="ibe-extracted-card">
-                  <div class="ibe-ext-top">
-                    <span class="ibe-check">✓</span>
+            <div class="carousel-slide">
+              <article class="magic-card campaign-card campaign-full">
+                <div class="card-glow"></div>
+                <div class="ibe-banner alt-slide-banner">
+                  <div class="ibe-brand-row">
+                    <div class="ibe-logo-mark">H</div>
+                    <span class="ibe-divider">|</span>
+                    <span class="ibe-brand-name">Harborline<br />Enterprise</span>
+                  </div>
+                  <div class="alt-slide-grid">
                     <div>
-                      <div class="ibe-ext-title">Extraction Complete!</div>
-                      <div class="ibe-ext-sub">Invoice data has been successfully extracted.</div>
+                      <span class="pill">CAMPAIGN 03</span>
+                      <h3 class="ibe-title">Upcoming <span>Releases</span></h3>
+                      <p class="ibe-desc">Next-wave software builds and product updates rolling out across Harborline Enterprise.</p>
+                      <a href="#channels" class="ibe-cta">Stay Updated →</a>
                     </div>
-                  </div>
-                  <div class="ibe-ext-box">
-                    <div class="ibe-ext-label">Line Items</div>
-                    <div class="ibe-ext-row">
-                      <span>Web Development Services</span>
-                      <span>1</span>
-                      <span>$2,500.00</span>
-                      <span>$2,500.00</span>
-                    </div>
-                    <div class="ibe-ext-row">
-                      <span>UI/UX Design</span>
-                      <span>1</span>
-                      <span>$1,200.00</span>
-                      <span>$1,200.00</span>
-                    </div>
-                    <div class="ibe-ext-row">
-                      <span>Consulting</span>
-                      <span>5</span>
-                      <span>$150.00</span>
-                      <span>$750.00</span>
-                    </div>
-                    <div class="ibe-ext-sum">
-                      <div><span>Subtotal</span><b>$4,450.00</b></div>
-                      <div><span>Tax (10%)</span><b>$445.00</b></div>
-                    </div>
-                    <div class="ibe-ext-total">
-                      <span>Total</span>
-                      <b>$4,895.00</b>
+                    <div class="alt-slide-panel">
+                      <div class="alt-stat"><span>NEXT</span><b>New Product Rollout</b></div>
+                      <div class="alt-stat"><span>LIVE</span><b>Official Channel Updates</b></div>
+                      <div class="alt-stat"><span>CORE</span><b>Focused Execution</b></div>
                     </div>
                   </div>
                 </div>
-
-                <div class="ibe-tag-pill">
-                  <span>📈</span>
-                  <span>Accurate. Fast. Reliable.</span>
-                </div>
-              </div>
+              </article>
             </div>
           </div>
-        </article>
+        </div>
+
+        <button type="button" class="carousel-arrow next" id="campNext" aria-label="Next campaign">&#8250;</button>
+      </div>
+
+      <div class="carousel-dots" id="campDots" role="tablist" aria-label="Campaign slides">
+        <button type="button" class="camp-dot is-active" data-slide="0" aria-label="Slide 1"></button>
+        <button type="button" class="camp-dot" data-slide="1" aria-label="Slide 2"></button>
+        <button type="button" class="camp-dot" data-slide="2" aria-label="Slide 3"></button>
       </div>
     </section>
 
