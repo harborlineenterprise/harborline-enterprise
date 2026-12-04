@@ -921,3 +921,42 @@ main {
     grid-template-columns: 1fr;
   }
 }
+
+.carousel-bottom-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: rgba(14, 19, 30, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.carousel-counter {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #38bdf8;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 0;
+}
+
+.carousel-hint {
+  font-size: 0.75rem;
+  color: #94a3b8;
+}
+
+@media (max-width: 600px) {
+  .carousel-bottom-bar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

@@ -70,3 +70,19 @@ if (campTrack && campPrev && campNext && campDots.length) {
     }, { passive: true });
   }
 }
+
+const campCounter = document.getElementById("campCounter");
+if (campTrack && campPrev && campNext && campDots.length) {
+  const syncCounter = () => {
+    const activeIndex = campDots.findIndex((d) => d.classList.contains("is-active"));
+    if (campCounter && activeIndex >= 0) {
+      campCounter.textContent = `0${activeIndex + 1} / 0${campDots.length}`;
+    }
+  };
+  campPrev.addEventListener("click", () => setTimeout(syncCounter, 0));
+  campNext.addEventListener("click", () => setTimeout(syncCounter, 0));
+  campDots.forEach((d) => d.addEventListener("click", () => setTimeout(syncCounter, 0)));
+  if (campViewport) {
+    campViewport.addEventListener("pointerup", () => setTimeout(syncCounter, 0), { passive: true });
+  }
+}
